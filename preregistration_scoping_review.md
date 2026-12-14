@@ -188,7 +188,7 @@ OR TI "review"
 |---|---|
 | Population | Healthy adults, ages 18–55, covered by the included reviews' primary literature |
 | Intervention | A manipulation of a primary resistance training variable that increases intraset/intrasession performance decrement or perceived effort relative to a traditional condition (e.g., drop sets, rest-pause/myo-reps, rest interval duration, relative load, rep tempo, exercise order, pre-exhaustion, supersets, blood flow restriction, proximity to failure, set volume) |
-| Comparator | At least two protocols compared within the review, where one arm reflects the manipulated training variable and the other reflects a traditional/control resistance training condition, with all variables matched besides the independent variable(s) |
+| Comparator | At least two protocols compared within the review, where one arm reflects the manipulated training variable and the other reflects a traditional/control resistance training condition, with all variables matched besides the independent variable(s). For blood flow restriction, BFR training at any load may be compared with training without BFR at a matched or unmatched load; when loads are unmatched, load and occlusion are treated as the independent variables. | 
 | Outcome | Muscle hypertrophy, including direct measures (muscle biopsy, ultrasound, magnetic resonance imaging, computed tomography) and indirect measures (lean mass, fat free mass, limb circumference, limb girth) |
 | Article types | Narrative review, systematic review, meta-analysis, scoping review, or umbrella review |
 | Publication window | 2011–2026 |
@@ -208,6 +208,8 @@ For each included review, the following will be extracted:
 | Measure of hypertrophy | Method(s) by which hypertrophy was assessed across the review's primary studies |
 | Direction of effect | Favors the manipulated condition / favors the traditional condition / no difference / mixed |
 | Magnitude and precision (quantitative reviews only) | Pooled effect size and its confidence/credible interval, where reported |
+| Fatigue measure | Method(s) by which acute fatigue may have been assessed, or discussed but not measured, or not discussed |
+| Fatigue direction | Which condition the review reports as producing greater acute fatigue: manipulated / traditional / no difference / mixed / not reported |
 | Most-updated flag | Marked for the most recent/comprehensive meta-analysis within an intervention domain |
 
 ---
